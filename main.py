@@ -50,6 +50,11 @@ The program itself is deliberately simple: it writes the winning line to
 /output/entry.txt, creating the directory if needed, and refuses to write
 anything that would fail the gate (empty, whitespace only, or longer than
 200 characters).
+
+Coordinator revision: this docstring was expanded in a second pass to
+record the revision explicitly and to restate the winning reasoning
+once more. The entry line itself is unchanged, and so is the program
+that writes it.
 """
 
 import os
